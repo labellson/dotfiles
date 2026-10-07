@@ -3,9 +3,27 @@ profile home {
     output "Dell Inc. DELL P2418D MY3ND94P0FXT" enable position 1920,0
 }
 
-profile motherbase {
-    output eDP-1 enable position 0,1080
-    output "Samsung Electric Company SAMSUNG 0x00000001" enable position 0,0
+# profile motherbase {
+#     output eDP-1 enable position 0,1080
+#     output "Samsung Electric Company SAMSUNG 0x00000001" enable position 0,0
+# }
+
+profile standup-room {
+    output eDP-1 enabe mode 1920x1080 position 0,0
+    output "Samsung Electric Company SAMSUNG Unknown" mode 1920x1080 enable position 0,0
+
+    exec wl-mirror --fullscreen-output HDMI-A-1 eDP-1
+}
+
+# profile standup-room {
+#     output eDP-1 enabe position 0,1080
+#     output "Samsung Electric Company SAMSUNG Unknown" enable position 0,0
+# }
+
+profile work-01 {
+    output eDP-1 enable position 1600,1440
+    output "Lenovo * V90E62A1" enable position 0,0
+    output "Lenovo * V90EAE9W" enable position 2560,0
 }
 
 profile home-xiaoyue {
