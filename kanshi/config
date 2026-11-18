@@ -84,3 +84,27 @@ profile work-05 {
     output "Lenovo * V309L6NG" enable position 0,0
     output "Lenovo * V302G84Z" enable position 2560,360 scale 1
 }
+
+profile work-06 {
+    output eDP-1 enable position 1600,1440
+    output "Lenovo * V305FCPB" enable position 0,0
+    output "Lenovo * V305FBPX" enable position 2560,0
+}
+
+profile work-07 {
+    output eDP-1 enable position 1600,1440
+    output "Lenovo * V309L6PL" enable position 0,0
+    output "Lenovo * V3098Y3G" enable position 2560,0
+}
+
+profile work-08 {
+    output eDP-1 enable position 1600,1440
+    output "Lenovo * V305FBKD" enable position 0,0
+    output "Lenovo * V305FDDX" enable position 2560,0
+}
+
+profile work-09 {
+    output eDP-1 enable position 1600,1440
+    output "Lenovo * V305FBR5" enable position 0,0
+    output "Lenovo * V305FBPH" enable position 2560,0
+}
