@@ -7,6 +7,7 @@ in
   imports = [
     ./fish.nix
 
+    ../../home-manager/modules/sops.nix
     ../../home-manager/modules/tinty
     ../../home-manager/modules/gammastep.nix
     ../../home-manager/modules/llm
@@ -24,6 +25,8 @@ in
     ../../home-manager/roles/firefox
     ../../home-manager/roles/emacs
     ../../home-manager/roles/developer
+
+    ../../home-manager/secrets/mealie.nix
   ];
 
   # gnupg

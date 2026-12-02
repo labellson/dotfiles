@@ -22,6 +22,14 @@
       url = "github:peteonrails/voxtype";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    sops-nix = {
+      url = "github:Mic92/sops-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+    nix-secrets = {
+      url = "git+ssh://git@codeberg.org/labellson/nix-secrets.git";
+      flake = false;
+    };
   };
 
   outputs = { self, nixpkgs, home-manager, nixpkgs-unstable, ...}@inputs:
@@ -91,6 +99,7 @@
         home-manager.lib.homeManagerConfiguration {
           extraSpecialArgs = {
             inherit inputs pkgsUnstable dlsFuncs vars;
+            privateConfig = builtins.fromJSON (builtins.readFile "${builtins.toString inputs.nix-secrets}/private.json");
           };
           pkgs = nixpkgs-unstable.legacyPackages.x86_64-linux;
           modules = [
