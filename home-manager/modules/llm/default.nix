@@ -12,6 +12,7 @@ in
   imports = [
     ./t3code.nix
     ./ollama.nix
+    ./pi-coding-agent.nix
   ];
 
   home.packages = with pkgsUnstable; [
