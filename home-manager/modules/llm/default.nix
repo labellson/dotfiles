@@ -11,6 +11,7 @@ in
 {
   imports = [
     ./t3code.nix
+    ./ollama.nix
   ];
 
   home.packages = with pkgsUnstable; [

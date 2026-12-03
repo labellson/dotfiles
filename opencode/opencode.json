@@ -12,11 +12,11 @@
       "package": "aisdk:@ai-sdk/openai-compatible",
       "name": "llama-server (local-new)",
       "settings": {
-        "baseURL": "http://127.0.0.1:8080/v1"
+        "baseURL": "http://127.0.0.1:9931/v1"
       },
       "models": {
-        "qwen3-coder:a3b": {
-          "name": "Qwen3-Coder: 0.8B (local)",
+        "qwen3.5-35B:a3b-gguf": {
+          "name": "Qwen3.8: 27B GGUF (local)",
           "limit": {
             "context": 128000,
             "output": 65536
