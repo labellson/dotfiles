@@ -4,6 +4,8 @@
   imports = [
     ./home-configuration.nix
 
+    ./modules/syncthing.nix
+
     ../../home-manager/modules/tinty
     ../../home-manager/modules/llm
     ../../home-manager/modules/i18n.nix
@@ -11,7 +13,6 @@
     ../../home-manager/modules/nh.nix
     ../../home-manager/modules/yazi.nix
     ../../home-manager/modules/darkman.nix
-    ../../home-manager/modules/syncthing.nix
     ../../home-manager/modules/tailscale.nix
     ../../home-manager/modules/fonts.nix
     ../../home-manager/modules/anki.nix
