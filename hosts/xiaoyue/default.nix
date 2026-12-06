@@ -21,5 +21,8 @@
     ../../home-manager/roles/firefox
     ../../home-manager/roles/emacs
     ../../home-manager/roles/developer
+
+    ../../home-manager/modules/sops.nix
+    ../../home-manager/secrets/mealie.nix
   ];
 }
