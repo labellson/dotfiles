@@ -27,8 +27,9 @@ in
     };
   };
 
-  # darkman home manager unit BindsTo=graphical-session.target. Apparently this
-  # triggers the unit to run before WAYLAND_DISPLAY or NIRI_SOCKET is set.
-  # Therefore it makes it fail
-  systemd.user.services.darkman.Unit.BindsTo = lib.mkForce [ ];
+  # darkman home manager sometimes starts before the graphical-sessionl.target.
+  # Apparently this triggers the unit to run before WAYLAND_DISPLAY or
+  # NIRI_SOCKET is set. Therefore it makes it fail. Ordering after the target
+  # ensures the environment is already imported.
+  systemd.user.services.darkman.Unit.After = [ "graphical-session.target" ];
 }
