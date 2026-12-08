@@ -6,6 +6,7 @@ let
     lib.map mkSymlink [
       "niri/noctalia-shell.kdl"
       "noctalia/noctalia-config.toml"
+      "noctalia/templates/tinty-base16.yaml"
       # TODO: this two are for noctalia v4. should be deleted at some point
       "noctalia/settings.json"
       "noctalia/plugins.json"

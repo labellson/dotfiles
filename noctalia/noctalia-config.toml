@@ -301,6 +301,12 @@ wallpaper_scheme = "soft"
     [theme.templates]
     community_ids = [ "pywalfox-beta4" ]
 
+        [theme.templates.user.tinty]
+        hook_async = false
+        input_path = "$XDG_CONFIG_HOME/noctalia/templates/tinty-base16.yaml"
+        output_path = "$XDG_DATA_HOME/tinted-theming/tinty/custom-schemes/base16/noctalia.yaml"
+        post_hook = "tinty apply base16-noctalia && pkill --signal SIGUSR1 kitty"
+
 [wallpaper]
 transition_on_startup = true
 
