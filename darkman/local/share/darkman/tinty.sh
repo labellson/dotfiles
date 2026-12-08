@@ -3,7 +3,7 @@
 ## https://github.com/tinted-theming/tinty
 
 niri msg action do-screen-transition --delay-ms 250
-tinty apply "base16-oksolar-${1}"
+tinty apply "base16-noctalia"
 
 # needed to tell active kitty windows to reload the theme. Does not seem to work
 # as a hook in tinty config
