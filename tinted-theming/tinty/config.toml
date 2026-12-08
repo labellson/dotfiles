@@ -24,6 +24,13 @@ hook = "cp -f %f ~/.config/waybar/"
 supported-systems = ["base16"]
 
 [[items]]
+name = "base16-emacs"
+path = "https://github.com/tinted-theming/base16-emacs"
+themes-dir = "build"
+theme-file-extension = "-theme.el"
+supported-systems = ["base16"]
+
+[[items]]
 name = "base16-fuzzel"
 path = "https://codeberg.org/labellson/base16-fuzzel"
 themes-dir = "themes"
