@@ -41,5 +41,7 @@ in
     polybar-pulseaudio-control
     # needed to mirror the screen
     wl-mirror
+    # command line copy/paste utilities for wayland
+    wl-clipboard
   ];
 }
