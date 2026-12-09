@@ -122,10 +122,14 @@ in
     };
   };
 
-  xdg.configFile = {
-    "gtk-4.0/gtk-dark.css".source = "${adw-colors}/themes/adw-solarized/gtk4-dark.css";
-    "gtk-4.0/gtk-light.css".source = "${adw-colors}/themes/adw-solarized/gtk4-light.css";
-    "gtk-3.0/gtk-dark.css".source = "${adw-colors}/themes/adw-solarized/gtk3-dark.css";
-    "gtk-3.0/gtk-light.css".source = "${adw-colors}/themes/adw-solarized/gtk3-light.css";
-  };
+  # NOTE old good old solarized templates. I love this colorscheme, but I'm
+  # trying to use something else for some time. Plus noctalia what I use now
+  # also supports solarized
+  #
+  # xdg.configFile = {
+  #   "gtk-4.0/gtk-dark.css".source = "${adw-colors}/themes/adw-solarized/gtk4-dark.css";
+  #   "gtk-4.0/gtk-light.css".source = "${adw-colors}/themes/adw-solarized/gtk4-light.css";
+  #   "gtk-3.0/gtk-dark.css".source = "${adw-colors}/themes/adw-solarized/gtk3-dark.css";
+  #   "gtk-3.0/gtk-light.css".source = "${adw-colors}/themes/adw-solarized/gtk3-light.css";
+  # };
 }
