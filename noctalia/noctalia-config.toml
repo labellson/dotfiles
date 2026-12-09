@@ -424,7 +424,8 @@ source = "wallpaper"
 wallpaper_scheme = "m3-monochrome"
 
     [theme.templates]
-    community_ids = [ "pywalfox-beta4" ]
+    builtin_ids = [ "gtk3", "gtk4" ]
+    community_ids = [ "pywalfox-beta4", "thunar" ]
 
         [theme.templates.user.tinty]
         hook_async = false
