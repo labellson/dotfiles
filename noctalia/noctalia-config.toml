@@ -6,10 +6,13 @@ order = [ "default" ]
     end = [ "group:g3", "group:g4", "group:g1", "session" ]
     font_family = "GohuFont uni14 Nerd Font Mono"
     margin_ends = 0
-    start = [ "wallpaper", "clipboard", "summary", "group:g5" ]
+    start = [ "group:g7", "group:g5" ]
 
         [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
         border = "outline_variant"
+        border_width = 1.0
         enabled = true
         fill = "surface_container"
         id = "g1"
@@ -18,7 +21,10 @@ order = [ "default" ]
         padding = 6.0
 
         [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
         border = "outline_variant"
+        border_width = 1.0
         enabled = true
         fill = "surface_container"
         id = "g2"
@@ -27,7 +33,10 @@ order = [ "default" ]
         padding = 14.0
 
         [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
         border = ""
+        border_width = 1.0
         enabled = true
         fill = "#2B90D8"
         foreground = "#FBF7EF"
@@ -37,7 +46,10 @@ order = [ "default" ]
         padding = 6.0
 
         [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
         border = "secondary"
+        border_width = 1.0
         enabled = true
         fill = "surface_container"
         id = "g4"
@@ -46,7 +58,10 @@ order = [ "default" ]
         padding = 6.0
 
         [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
         border = "outline_variant"
+        border_width = 1.0
         enabled = true
         fill = "surface_container"
         id = "g5"
@@ -55,13 +70,29 @@ order = [ "default" ]
         padding = 6.0
 
         [[bar.default.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
         border = "#819500"
+        border_width = 1.0
         enabled = true
         fill = "surface_container"
         id = "g6"
         members = [ "cat", "media", "audio_visualizer" ]
         opacity = 1.0
         padding = 6.0
+
+        [[bar.default.capsule_group]]
+        accordion = true
+        accordion_delay_ms = 100
+        accordion_direction = "start"
+        accordion_duration = 200
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g7"
+        members = [ "Arrow", "wallpaper", "clipboard", "bar", "summary" ]
+        opacity = 0.0
+        padding = 0.0
 
 [battery]
 warning_threshold = 15
@@ -82,16 +113,106 @@ sidebar = "full"
     show_events_location = true
 
 [desktop_widgets]
-enabled = false
+enabled = true
 schema_version = 2
-widget_order = []
+widget_order = [
+    "desktop-widget-0000000000000001",
+    "desktop-widget-0000000000000002",
+    "desktop-widget-0000000000000003",
+    "desktop-widget-0000000000000004"
+]
 
     [desktop_widgets.grid]
-    cell_size = 16
+    cell_size = 8
     major_interval = 4
     visible = true
 
-    [desktop_widgets.widget]
+    [desktop_widgets.widget.desktop-widget-0000000000000001]
+    box_height = 384.0
+    box_width = 592.0
+    cx = 328.0
+    cy = 260.0
+    enabled = false
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "calendar"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000001.settings]
+        background_color = "surface"
+        background_opacity = 0.5
+        background_radius = 12
+        font_family = "FantasqueSansM Nerd Font Propo"
+        show_events = true
+        show_events_location = false
+        show_week_numbers = false
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 95.0
+    cy = 116.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "weather"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        background = false
+        background_opacity = 0.10000000000000001
+        background_radius = 12
+        font_family = "FantasqueSansM Nerd Font Propo"
+        forecast_days = 2
+        show_forecast = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000003]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 105.0
+    cy = 600.25
+    enabled = false
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "weather"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000003.settings]
+        background = false
+        font_family = "FantasqueSansM Nerd Font Propo"
+        forecast_days = 2
+        show_forecast = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000004]
+    box_height = 528.0
+    box_width = 696.0
+    cx = 920.0
+    cy = 548.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "fancy_audio_visualizer"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000004.settings]
+        background = false
+        background_color = "surface"
+        background_opacity = 0.80000000000000004
+        background_padding = 10
+        background_radius = 12
+        bar_width = 0.59999999999999998
+        bloom_intensity = 0.65000000000000002
+        fade_when_idle = true
+        inner_diameter = 0.69999999999999996
+        primary_color = "primary"
+        ring_opacity = 0.0
+        rotation_speed = 0.5
+        secondary_color = "secondary"
+        sensitivity = 1.5
+        visualization_mode = "rings"
+        wave_thickness = 1.0
 
 [hooks]
 theme_mode_changed = "[ $NOCTALIA_THEME_MODE = \"dark\" ] && darkman set dark || darkman set light"
@@ -261,6 +382,9 @@ system_collector_enabled = true
 api_key = "jWfAvVISrkiLYKshUXrfwcv1fXiiXKuT"
 download_dir = "~/Pictures/Wallpapers/Wallhaven"
 
+[plugin_settings."noctalia/wallpaper_depth"]
+threshold = 20
+
 [plugins]
 enabled = [
     "noctalia/wallhaven",
@@ -268,7 +392,8 @@ enabled = [
     "apex077/eyecare",
     "alexander/screen-toolkit",
     "noctalia/world_clock",
-    "gustav0ar/drive-health"
+    "gustav0ar/drive-health",
+    "noctalia/wallpaper_depth"
 ]
 
 [shell]
@@ -292,11 +417,11 @@ screen_time_enabled = true
     directory = "~/scratch/Screenshots"
 
 [theme]
-builtin = "Noctalia"
+builtin = "Gruvbox"
 community_palette = "Solarized"
-mode = "auto"
-source = "community"
-wallpaper_scheme = "soft"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-monochrome"
 
     [theme.templates]
     community_ids = [ "pywalfox-beta4" ]
@@ -311,16 +436,20 @@ wallpaper_scheme = "soft"
 transition_on_startup = true
 
     [wallpaper.default]
-    path = "/home/labellson/Pictures/Wallpapers/Wallhaven/wallhaven-6lpdjl.jpg"
+    path = "/home/labellson/Pictures/Wallpapers/dark/wallhaven-zykr8j.jpg"
 
     [wallpaper.last]
-    path = "/home/labellson/Pictures/Wallpapers/Wallhaven/wallhaven-6lpdjl.jpg"
+    path = "/home/labellson/Pictures/Wallpapers/dark/wallhaven-zykr8j.jpg"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/labellson/Pictures/Wallpapers/Wallhaven/wallhaven-6lpdjl.jpg"
+    path = "/home/labellson/Pictures/Wallpapers/dark/wallhaven-zykr8j.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/labellson/Pictures/Wallpapers/Wallhaven/wallhaven-6lpdjl.jpg"
+    path = "/home/labellson/Pictures/Wallpapers/dark/wallhaven-zykr8j.jpg"
+
+[widget.Arrow]
+glyph = "arrow-autofit-right"
+type = "custom_button"
 
 [widget.active_window]
 max_length = 512
@@ -331,6 +460,9 @@ bands = 8
 color_1 = "secondary"
 color_2 = "#819500"
 width = 32
+
+[widget.bar]
+type = "noctalia/wallpaper_depth:bar"
 
 [widget.battery]
 icon_color = "#819500"
@@ -391,6 +523,7 @@ stat = "ram_pct"
 color = "secondary"
 
 [widget.summary]
+font_scale = 0.98999999999999999
 type = "gustav0ar/drive-health:summary"
 
 [widget.temp]
