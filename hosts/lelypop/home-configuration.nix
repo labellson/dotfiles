@@ -8,8 +8,6 @@
   home.packages = with pkgs; [
     pavucontrol
 
-    pgcli
-
     chromium
     obsidian
     vlc
@@ -21,11 +19,5 @@
     pandoc
     texliveFull
     xan
-
-    databricks-cli
-    azure-cli
-
-    teams-for-linux
-    snx-rs
   ];
 }
