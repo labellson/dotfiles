@@ -5,6 +5,7 @@ let
   confLinks = lib.mergeAttrsList (
     lib.map mkSymlink [
       "opencode/opencode.json"
+      "opencode/skills/targetprocess/SKILL.md"
     ]
   );
 in
