@@ -97,6 +97,22 @@
         "url": "ssh://git@codeberg.org/labellson/nix-secrets.git"
       }
     },
+    "nix-work-secrets": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1797412118,
+        "narHash": "sha256-KNb7M/qK/uR4R6FyJw8V6kWM9o8EEF/AlykVAZMyXtE=",
+        "ref": "refs/heads/main",
+        "rev": "127d299507c75ff3a406d592072ea34f73dec484",
+        "revCount": 1,
+        "type": "git",
+        "url": "ssh://git@gitlab.lelyonline.com/daniel.lagunasoto/nix-work-secrets.git"
+      },
+      "original": {
+        "type": "git",
+        "url": "ssh://git@gitlab.lelyonline.com/daniel.lagunasoto/nix-work-secrets.git"
+      }
+    },
     "nixpkgs": {
       "locked": {
         "lastModified": 1796288735,
@@ -166,6 +182,7 @@
         "home-manager": "home-manager",
         "nfsm-flake": "nfsm-flake",
         "nix-secrets": "nix-secrets",
+        "nix-work-secrets": "nix-work-secrets",
         "nixpkgs": "nixpkgs",
         "nixpkgs-unstable": "nixpkgs-unstable",
         "noctalia": "noctalia",

@@ -30,6 +30,10 @@
       url = "git+ssh://git@codeberg.org/labellson/nix-secrets.git";
       flake = false;
     };
+    nix-work-secrets = {
+      url = "git+ssh://git@gitlab.lelyonline.com/daniel.lagunasoto/nix-work-secrets.git";
+      flake = false;
+    };
   };
 
   outputs = { self, nixpkgs, home-manager, nixpkgs-unstable, ...}@inputs:
@@ -99,7 +103,11 @@
         home-manager.lib.homeManagerConfiguration {
           extraSpecialArgs = {
             inherit inputs pkgsUnstable dlsFuncs vars;
+            # .json file containing non sensible info but things I do not want
+            # public. It will be saved in the nix store but I do not care much
+            # about it
             privateConfig = builtins.fromJSON (builtins.readFile "${builtins.toString inputs.nix-secrets}/private.json");
+            privateWorkConfig = builtins.fromJSON (builtins.readFile "${builtins.toString inputs.nix-work-secrets}/private.json");
           };
           pkgs = nixpkgs-unstable.legacyPackages.x86_64-linux;
           modules = [
