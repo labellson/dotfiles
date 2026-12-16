@@ -18,4 +18,10 @@
     hledger
     tradingview
   ];
+
+  specialisation."work".configuration = {
+    imports = [
+      ../../home-manager/roles/work
+    ];
+  };
 }
