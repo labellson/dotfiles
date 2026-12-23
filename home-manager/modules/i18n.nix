@@ -7,6 +7,7 @@ let
       "fcitx5/config"
       "fcitx5/profile"
       "fcitx5/conf/classicui.conf"
+      "fcitx5/conf/pinyin.conf"
     ]
   );
 in
